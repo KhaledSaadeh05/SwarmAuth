@@ -1,0 +1,22 @@
+# SwarmAuth Configuration
+
+# Swarm structure
+TOTAL_DRONES = 10
+NUM_MEMBER_DRONES = 9
+
+BASE_STATION_ID = "BS-01"
+LEADER_DRONE_ID = "UAV-01"
+
+# Cryptography
+ECC_CURVE = "SECP256R1"
+NONCE_SIZE = 32
+SESSION_KEY_SIZE = 32
+
+# Certificate
+CERTIFICATE_VALIDITY_DAYS = 365
+
+# Leader re-election weights
+BATTERY_WEIGHT = 0.30
+TRUST_WEIGHT = 0.30
+SIGNAL_WEIGHT = 0.20
+CPU_WEIGHT = 0.20
